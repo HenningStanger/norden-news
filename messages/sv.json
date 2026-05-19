@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "Hem",
+    "norway": "Norge",
+    "sweden": "Sverige",
+    "denmark": "Danmark"
+  },
+  "home": {
+    "title": "Skandinaviska nyheter",
+    "subtitle": "Senaste nytt från Norge, Sverige och Danmark",
+    "readMore": "Läs mer",
+    "publishedBy": "Publicerat av",
+    "noArticles": "Inga artiklar hittades",
+    "loadMore": "Ladda fler"
+  },
+  "filter": {
+    "all": "Alla länder",
+    "norway": "Norge",
+    "sweden": "Sverige",
+    "denmark": "Danmark"
+  },
+  "article": {
+    "readFull": "Läs hela artikeln",
+    "at": "hos",
+    "back": "Tillbaka till nyheter",
+    "publishedBy": "Av",
+    "relatedArticles": "Fler nyheter från"
+  }
+}

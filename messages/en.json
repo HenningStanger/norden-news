@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "Home",
+    "norway": "Norway",
+    "sweden": "Sweden",
+    "denmark": "Denmark"
+  },
+  "home": {
+    "title": "Scandinavian News",
+    "subtitle": "Latest news from Norway, Sweden and Denmark",
+    "readMore": "Read more",
+    "publishedBy": "Published by",
+    "noArticles": "No articles found",
+    "loadMore": "Load more"
+  },
+  "filter": {
+    "all": "All countries",
+    "norway": "Norway",
+    "sweden": "Sweden",
+    "denmark": "Denmark"
+  },
+  "article": {
+    "readFull": "Read full article",
+    "at": "at",
+    "back": "Back to news",
+    "publishedBy": "By",
+    "relatedArticles": "More news from"
+  }
+}
